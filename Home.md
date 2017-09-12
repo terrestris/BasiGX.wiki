@@ -20,16 +20,17 @@ sencha package repo add BasiGX http://terrestris.github.io/BasiGX/cmd/pkgs
 
     Add the packages GeoExt & BasiGX to the requirements in app.json.
 
-    "requires": [
-        "GeoExt",
-        "BasiGX"
-    ],
+   ` "requires": [`
+        `"GeoExt",`
+        `"BasiGX"`
+    `],`
 
     Call sencha app refresh
 
-Feedback
+## Feedback
 
 Feedback is more than welcome. Please open an issue or contact us directly via info@terrestris.de
-License
+
+## License
 
 GPL v3
