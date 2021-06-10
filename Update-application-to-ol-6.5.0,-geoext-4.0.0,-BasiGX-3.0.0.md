@@ -11,7 +11,7 @@ Installation
 Migration
 =========
 
-This will not include any changes related to WebGL rendering and VectorTiles. For more details about these check the openlayers release notes:
+This will not include any changes related to WebGL rendering, VectorTiles and some other very specific changes. For more details about these check the OpenLayers release notes:
 * https://github.com/openlayers/openlayers/releases/tag/v5.0.0
 * https://github.com/openlayers/openlayers/releases/tag/v6.0.0
 
