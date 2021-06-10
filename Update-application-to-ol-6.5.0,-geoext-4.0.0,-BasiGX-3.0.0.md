@@ -3,7 +3,7 @@ Here is a PR that makes an update like this: https://github.com/compassinformati
 Installation
 ============
 
-* Install ol 6.5.0: `npm i @geoext/openlayers-legacy`. The package provides `ol.js` and `ol-debug.js`. You can delete any static `ol.js` or `ol-debug.js` files that exist in your repository. *Important*: Only the `ol.js` file will work in IE 11 and similar old browsers. 
+* Install ol 6.5.0: `npm i @geoext/openlayers-legacy`. The package provides `ol.js` and `ol-debug.js`. You can delete any static `ol.js` or `ol-debug.js` files that exist in your repository. **Important**: Only the `ol.js` file will work in IE 11 and similar old browsers. 
 * Install `@geoext/geoext@4.0.0` (or higher) and `BasiGX@3.0.0` (or higher) via npm or update the git submodule.
 * Update paths in app.json (See [cpsi-mapview/app.json](https://github.com/compassinformatics/cpsi-mapview/pull/412/files#diff-96677aa35debfefd031d9d34d9c70369754ee3acb2d9a9d4090e98612efee6f5))
 * Update paths in karma conf (See [cpsi-mapview/karma-conf.common.js](https://github.com/compassinformatics/cpsi-mapview/pull/412/files#diff-a821fe8f8ba6d7c1559f24f6096e43adee753c9b9e0fe5b2c93f33d1abf65e70))
