@@ -58,7 +58,7 @@ Ext.define('SomeClass', {
 ```
 
 becomes:
-```
+```js
 Ext.define('SomeClass', {
   constructor: function () {
     this.doSomething = this.doSomething.bind(this); // store a bound version of the method
