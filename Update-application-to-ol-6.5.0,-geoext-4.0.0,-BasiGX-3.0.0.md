@@ -193,7 +193,7 @@ Search for `precompose`, `render` and `postcompose` but be careful as `ExtJS` al
 The OverviewMap requires a list of layers.
 ------------------------------------------
 
-Due to the constraint above (layers can only be added to a single map), the overview map needs to be constructed with a list of layers.
+Layers can only be added to a single map, therefore the overview map needs to be constructed with a list of layers.
 
 This causes a change in the `GeoExt.component.OverviewMap` component always needs to get passed their own layers. Check if all appearances of `GeoExt.component.OverviewMap` have a `layers` parameter.
 
