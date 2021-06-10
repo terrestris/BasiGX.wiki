@@ -244,3 +244,21 @@ Ext.create('GeoExt.data.store.Features', {
 ```
 
 Search codebase for `GeoExt.data.store.Features` and check if the layer was created with a source with a collection.
+
+`getFeatures()` returns original array
+--------------------------------------
+
+`ol.source.Vector#getFeatures()` now returns the original array it operates on (if any). This can cause issues if `.removeFeature()` is used on a loop on the array. Search for `.getFeatures()` and check if `.removeFeature()` is used in a loop. If so, change it like this:
+```js
+var features = source.getFeatures();
+features.forEach(function (f) {
+  source.removeFeature(f);
+});
+```
+becomes:
+```js
+var features = source.getFeatures().slice(0); // copy array before.
+features.forEach(function (f) {
+  source.removeFeature(f);
+});
+```
